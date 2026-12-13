@@ -1,0 +1,27 @@
+1. Gosset polytopes 1_21, 2_21, 3_21 and the E8 roots (4_21)
+  1_21 (5-demicube): 16 points on a sphere spanning R^5, cosines [Fraction(-3, 5), Fraction(1, 5)], 160 triangles, local cap 2
+  1_21 (5-demicube): |X| = 16 in R^5, triangle cosine 1/5, local cap 2, p vanishes at ['-3/5']: triangle-free sets have at most 5 points (16/3), so every 3-colouring of R^5 has a monochromatic triangle
+  2_21 (Schlafli): 27 points on a sphere spanning R^6, cosines [Fraction(-1, 2), Fraction(1, 4)], 720 triangles, local cap 2
+  2_21 (Schlafli): |X| = 27 in R^6, triangle cosine 1/4, local cap 2, p vanishes at ['-1/2']: triangle-free sets have at most 6 points (6), so every 4-colouring of R^6 has a monochromatic triangle
+  3_21 (Gosset): 56 points on a sphere spanning R^7, cosines [Fraction(-1, 1), Fraction(-1, 3), Fraction(1, 3)], 4032 triangles, local cap 3
+  3_21 (Gosset): |X| = 56 in R^7, triangle cosine 1/3, local cap 3, p vanishes at ['-1/3']: triangle-free sets have at most 10 points (10), so every 5-colouring of R^7 has a monochromatic triangle
+  4_21 (E8 roots): 240 points on a sphere spanning R^8, cosines [Fraction(-1, 1), Fraction(-1, 2), Fraction(0, 1), Fraction(1, 2)], 60480 triangles, local cap 4
+  4_21 (E8 roots): |X| = 240 in R^8, triangle cosine 1/2, local cap 4, p vanishes at ['0', '-1/2']: triangle-free sets have at most 32 points (32), so every 7-colouring of R^8 has a monochromatic triangle
+
+2. These are best possible for these point sets: triangle-free sets of the bound size, and colourings with one more colour
+  1_21 (5-demicube): triangle-free set of 5 points; 4-colouring with no monochromatic triangle
+  2_21 (Schlafli): triangle-free set of 6 points; 5-colouring with no monochromatic triangle
+  3_21 (Gosset): triangle-free set of 10 points; 6-colouring with no monochromatic triangle
+  4_21 (E8 roots): 2025 orthogonal frames; 15 of them partition the 120 lines; pairing them gives an 8-colouring with no monochromatic triangle, each class of two frames a triangle-free set of 32
+  (2.2s)
+
+3. The Leech lattice minimal vectors and sections (coordinates scaled by sqrt 8, norm 32)
+  196560 vectors, Golay code weight distribution checked; cosines from 20 sample vectors: [Fraction(-1, 1), Fraction(-1, 2), Fraction(-1, 4), Fraction(0, 1), Fraction(1, 4), Fraction(1, 2)]
+  Leech section, dim 24: |X| = 196560 in R^24, triangle cosine 1/2, local cap 46, p vanishes at ['1/4', '0', '-1/4', '-1/2']: triangle-free sets have at most 2808 points (2808), so every 69-colouring of R^24 has a monochromatic triangle
+  Leech section, dim 23: |X| = 93150 in R^23, triangle cosine 1/2, local cap 44, p vanishes at ['1/4', '0', '-1/4', '-1/2']: triangle-free sets have at most 2400 points (2400), so every 38-colouring of R^23 has a monochromatic triangle
+  Leech section, dim 22: |X| = 49896 in R^22, triangle cosine 1/2, local cap 42, p vanishes at ['1/4', '0', '-1/4', '-1/2']: triangle-free sets have at most 2046 points (2046), so every 24-colouring of R^22 has a monochromatic triangle
+  Leech section, dim 21: |X| = 27720 in R^21, triangle cosine 1/2, local cap 40, p vanishes at ['1/4', '0', '-1/4', '-1/2']: triangle-free sets have at most 1738 points (8694/5), so every 15-colouring of R^21 has a monochromatic triangle
+  Leech section, dim 20: |X| = 17400 in R^20, triangle cosine 1/2, local cap 38, p vanishes at ['1/4', '0', '-1/4', '-1/2']: triangle-free sets have at most 1472 points (19140/13), so every 11-colouring of R^20 has a monochromatic triangle
+  Leech section, dim 19: |X| = 10668 in R^19, triangle cosine 1/2, local cap 36, p vanishes at ['1/4', '0', '-1/4', '-1/2']: triangle-free sets have at most 1241 points (3724/3), so every 8-colouring of R^19 has a monochromatic triangle
+
+All checks passed (22.7s).
