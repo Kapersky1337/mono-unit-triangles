@@ -1,4 +1,4 @@
-# Monochromatic equilateral triangles in low dimensions
+# Monochromatic equilateral triangles and regular simplices in low dimensions
 
 Zeel Patel, December 2026
 
@@ -10,21 +10,24 @@ The classical bound, from the regular simplex (Erdős, Graham, Montgomery, Roths
 better was known for any c >= 3. Gasarch, Gezalyan and Parker list this as open in their 2025 SIGACT News
 column (Section 9 and Open Problem 9.1, which also asks for easier proofs).
 
-A five-page write-up is in [note.pdf](note.pdf). The verifier uses only the Python standard library and
-exact rational arithmetic, and runs in about 20 seconds:
+The same argument also gives new bounds for regular tetrahedra and larger regular simplices (below).
+
+A six-page write-up is in [note.pdf](note.pdf). The verifier uses only the Python standard library and
+exact rational arithmetic, and runs in about 30 seconds:
 
     python3 verify_triangles.py
 
 ## The results
 
-| dimension n | 5 | 6 | 7 | 8 | 19 | 20 | 21 | 22 | 23 | 24 |
-|---|---|---|---|---|---|---|---|---|---|---|
-| every c-coloring of R^n has a monochromatic unit triangle, for c up to | 3 | 4 | 5 | 7 | 8 | 11 | 15 | 24 | 38 | 69 |
-| simplex bound for the same c | 6 | 8 | 10 | 14 | 16 | 22 | 30 | 48 | 76 | 138 |
-| witness | 1_21 | 2_21 | 3_21 | E8 roots (4_21) | Leech sections | | | | | Leech |
+| dimension n | 5 | 6 | 7 | 8 | 20 | 21 | 22 | 23 | 24 |
+|---|---|---|---|---|---|---|---|---|---|
+| every c-coloring of R^n has a monochromatic unit triangle, for c up to | 3 | 4 | 5 | 7 | 11 | 15 | 24 | 38 | 69 |
+| simplex bound for the same c | 6 | 8 | 10 | 14 | 22 | 30 | 48 | 76 | 138 |
+| witness | 1_21 | 2_21 | 3_21 | E8 roots (4_21) | Leech sections | | | | Leech |
 
 The witnesses are the four Gosset polytopes k_21 (16, 27, 56 and 240 points) and the minimal vectors of the
-Leech lattice (196560 points) and of its sections, the laminated lattices of dimension 19 to 23.
+Leech lattice (196560 points) and of its sections, the laminated lattices of dimension 20 to 23. (The
+19-dimensional section gives only 8 colors, which the simplex already gives in R^16.)
 
 ## The E8 proof
 
@@ -57,14 +60,36 @@ For the 5-demicube there is also a proof by Ramsey's theorem: its 16 points are 
 three are pairwise at distance 2, so R(3,3) = 6 puts a triangle in any 6 of them, and 3 colors on 16 points
 leave one color with 6.
 
+## Regular simplices
+
+A set with no regular simplex on m vertices meets the neighbourhood of each of its points in a set with no
+regular simplex on m - 1 vertices, inside the link of that point. So the cap in the lemma can be computed one
+level down, and the whole thing runs recursively: for E8 the links are 3_21, 2_21, 1_21, ..., and for the
+Leech lattice the links have inner products that a three-line integrality argument pins down. Every
+c-coloring of R^n contains a monochromatic unit regular simplex with m vertices for
+
+| m (vertices) | (n, c) | simplex bound needs |
+|---|---|---|
+| 4 (tetrahedron) | (7, 3), (8, 4), (20, 7), (21, 9), (22, 14), (23, 22), (24, 41) | 9, 12, 21, 27, 42, 66, 123 |
+| 5 | (7, 2), (22, 8), (23, 12), (24, 22) | 8, 32, 48, 88 |
+| 6 | (8, 2), (23, 7), (24, 12) | 10, 35, 60 |
+| 7 | (23, 4), (24, 8) | 24, 48 |
+| 8 | (24, 5) | 35 |
+
+For tetrahedra in E8: the link of a root is 3_21, where a triangle-free set has at most 10 points, so a root
+in a tetrahedron-free set I has at most 10 neighbours in I, and the E8 polynomial gives |I| <= 16 + 4*10 = 56,
+less than 240/4. Grouping the 15 frames in threes 5-colors the roots with no monochromatic tetrahedron, so 4
+is exact for E8. In the same way every 2-coloring of the E8 roots has a monochromatic regular simplex with six
+vertices (at most 112 roots avoid one), and five frames per color show that 3 colors suffice.
+
 ## Files
 
 | file | what it is |
 |---|---|
 | [note.pdf](note.pdf), [note.tex](note.tex) | the write-up |
-| [verify_triangles.py](verify_triangles.py) | builds every point set (the Leech vectors from the Golay code), checks inner products, local caps, polynomial certificates, section sizes, and the sharpness examples |
+| [verify_triangles.py](verify_triangles.py) | builds every point set (the Leech vectors from the Golay code), checks inner products, local caps, link inner products, every polynomial certificate in every recursion, section sizes, and the sharpness examples |
 | [verify_triangles.log](verify_triangles.log) | output of the verifier |
-| [colorings.json](colorings.json) | coordinates, a largest triangle-free set, and a coloring with one more color for 1_21, 2_21 and 3_21 |
+| [colorings.json](colorings.json) | coordinates, a largest triangle-free set, and a coloring with one more color for 1_21, 2_21 and 3_21; a tetrahedron-free set of 16 points and a 4-coloring with no monochromatic tetrahedron for 3_21 |
 
 ## Related
 

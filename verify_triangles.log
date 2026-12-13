@@ -22,6 +22,37 @@
   Leech section, dim 22: |X| = 49896 in R^22, triangle cosine 1/2, local cap 42, p vanishes at ['1/4', '0', '-1/4', '-1/2']: triangle-free sets have at most 2046 points (2046), so every 24-colouring of R^22 has a monochromatic triangle
   Leech section, dim 21: |X| = 27720 in R^21, triangle cosine 1/2, local cap 40, p vanishes at ['1/4', '0', '-1/4', '-1/2']: triangle-free sets have at most 1738 points (8694/5), so every 15-colouring of R^21 has a monochromatic triangle
   Leech section, dim 20: |X| = 17400 in R^20, triangle cosine 1/2, local cap 38, p vanishes at ['1/4', '0', '-1/4', '-1/2']: triangle-free sets have at most 1472 points (19140/13), so every 11-colouring of R^20 has a monochromatic triangle
-  Leech section, dim 19: |X| = 10668 in R^19, triangle cosine 1/2, local cap 36, p vanishes at ['1/4', '0', '-1/4', '-1/2']: triangle-free sets have at most 1241 points (3724/3), so every 8-colouring of R^19 has a monochromatic triangle
 
-All checks passed (22.7s).
+4. Regular simplices: an m-clique is m points with pairwise cosine 1/2 (unit edges after scaling)
+  E8 roots: links along a maximal clique of 7 points have sizes [240, 56, 27, 16, 10, 6, 3]; link cosines as claimed
+  Leech minimal vectors: links along a maximal clique of 23 points have sizes [196560, 4600, 891, 336, 170, 100, 66, 48, 46, 30, 21, 16, 15, 12, 11, 10, 9, 7, 6, 5, 4, 3, 2]; link cosines as claimed
+  3 points: 1_21: sets with no 3-clique have at most 5 points, so every 3-colouring of R^5 has a monochromatic regular simplex with 3 vertices (the simplex construction gives 2)
+  3 points: 2_21: sets with no 3-clique have at most 6 points, so every 4-colouring of R^6 has a monochromatic regular simplex with 3 vertices (the simplex construction gives 3)
+  3 points: 3_21: sets with no 3-clique have at most 10 points, so every 5-colouring of R^7 has a monochromatic regular simplex with 3 vertices (the simplex construction gives 3)
+  3 points: 4_21 (E8 roots): sets with no 3-clique have at most 32 points, so every 7-colouring of R^8 has a monochromatic regular simplex with 3 vertices (the simplex construction gives 4)
+  3 points: Leech, dim 20: sets with no 3-clique have at most 1472 points, so every 11-colouring of R^20 has a monochromatic regular simplex with 3 vertices (the simplex construction gives 10)
+  3 points: Leech, dim 21: sets with no 3-clique have at most 1738 points, so every 15-colouring of R^21 has a monochromatic regular simplex with 3 vertices (the simplex construction gives 10)
+  3 points: Leech, dim 22: sets with no 3-clique have at most 2046 points, so every 24-colouring of R^22 has a monochromatic regular simplex with 3 vertices (the simplex construction gives 11)
+  3 points: Leech, dim 23: sets with no 3-clique have at most 2400 points, so every 38-colouring of R^23 has a monochromatic regular simplex with 3 vertices (the simplex construction gives 11)
+  3 points: Leech, dim 24: sets with no 3-clique have at most 2808 points, so every 69-colouring of R^24 has a monochromatic regular simplex with 3 vertices (the simplex construction gives 12)
+  4 points: 3_21: sets with no 4-clique have at most 16 points, so every 3-colouring of R^7 has a monochromatic regular simplex with 4 vertices (the simplex construction gives 2)
+  4 points: 4_21 (E8 roots): sets with no 4-clique have at most 56 points, so every 4-colouring of R^8 has a monochromatic regular simplex with 4 vertices (the simplex construction gives 2)
+  4 points: Leech, dim 20: sets with no 4-clique have at most 2436 points, so every 7-colouring of R^20 has a monochromatic regular simplex with 4 vertices (the simplex construction gives 6)
+  4 points: Leech, dim 21: sets with no 4-clique have at most 2898 points, so every 9-colouring of R^21 has a monochromatic regular simplex with 4 vertices (the simplex construction gives 7)
+  4 points: Leech, dim 22: sets with no 4-clique have at most 3432 points, so every 14-colouring of R^22 has a monochromatic regular simplex with 4 vertices (the simplex construction gives 7)
+  4 points: Leech, dim 23: sets with no 4-clique have at most 4050 points, so every 22-colouring of R^23 has a monochromatic regular simplex with 4 vertices (the simplex construction gives 7)
+  4 points: Leech, dim 24: sets with no 4-clique have at most 4765 points, so every 41-colouring of R^24 has a monochromatic regular simplex with 4 vertices (the simplex construction gives 8)
+  5 points: 3_21: sets with no 5-clique have at most 24 points, so every 2-colouring of R^7 has a monochromatic regular simplex with 5 vertices (the simplex construction gives 1)
+  5 points: Leech, dim 22: sets with no 5-clique have at most 6204 points, so every 8-colouring of R^22 has a monochromatic regular simplex with 5 vertices (the simplex construction gives 5)
+  5 points: Leech, dim 23: sets with no 5-clique have at most 7350 points, so every 12-colouring of R^23 has a monochromatic regular simplex with 5 vertices (the simplex construction gives 5)
+  5 points: Leech, dim 24: sets with no 5-clique have at most 8679 points, so every 22-colouring of R^24 has a monochromatic regular simplex with 5 vertices (the simplex construction gives 6)
+  6 points: 4_21 (E8 roots): sets with no 6-clique have at most 112 points, so every 2-colouring of R^8 has a monochromatic regular simplex with 6 vertices (the simplex construction gives 1)
+  6 points: Leech, dim 23: sets with no 6-clique have at most 12825 points, so every 7-colouring of R^23 has a monochromatic regular simplex with 6 vertices (the simplex construction gives 4)
+  6 points: Leech, dim 24: sets with no 6-clique have at most 15188 points, so every 12-colouring of R^24 has a monochromatic regular simplex with 6 vertices (the simplex construction gives 4)
+  7 points: Leech, dim 23: sets with no 7-clique have at most 19425 points, so every 4-colouring of R^23 has a monochromatic regular simplex with 7 vertices (the simplex construction gives 3)
+  7 points: Leech, dim 24: sets with no 7-clique have at most 23017 points, so every 8-colouring of R^24 has a monochromatic regular simplex with 7 vertices (the simplex construction gives 4)
+  8 points: Leech, dim 24: sets with no 8-clique have at most 36078 points, so every 5-colouring of R^24 has a monochromatic regular simplex with 8 vertices (the simplex construction gives 3)
+  E8: grouping the 15 frames in threes 5-colours the roots with none of the 241920 regular tetrahedra monochromatic
+  3_21: 10080 regular tetrahedra; a tetrahedron-free set of 16 and a 4-colouring with none monochromatic
+
+All checks passed (29.8s).
