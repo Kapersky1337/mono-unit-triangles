@@ -54,5 +54,6 @@
   8 points: Leech, dim 24: sets with no 8-clique have at most 36078 points, so every 5-colouring of R^24 has a monochromatic regular simplex with 8 vertices (the simplex construction gives 3)
   E8: grouping the 15 frames in threes 5-colours the roots with none of the 241920 regular tetrahedra monochromatic
   3_21: 10080 regular tetrahedra; a tetrahedron-free set of 16 and a 4-colouring with none monochromatic
+  3_21: 12096 regular simplices with 5 vertices; a 3-colouring with none monochromatic, so 2 colours is exact
 
-All checks passed (29.8s).
+All checks passed (30.1s).

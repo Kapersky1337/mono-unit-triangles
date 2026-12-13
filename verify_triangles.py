@@ -409,6 +409,10 @@ def main():
     col = dt['colouring']
     assert max(col) + 1 == 4 and not any(col[a] == col[b] == col[c_] == col[d_] for a, b, c_, d_ in tets3)
     print(f'  3_21: {len(tets3)} regular tetrahedra; a tetrahedron-free set of 16 and a 4-colouring with none monochromatic')
+    k5 = [q + (e,) for q in tets3 for e in adj3[q[0]] & adj3[q[1]] & adj3[q[2]] & adj3[q[3]] if e > q[3]]
+    col = data['3_21_5cliques']['colouring']
+    assert len(k5) == 12096 and max(col) + 1 == 3 and not any(len({col[v] for v in q}) == 1 for q in k5)
+    print(f'  3_21: {len(k5)} regular simplices with 5 vertices; a 3-colouring with none monochromatic, so 2 colours is exact')
     print(f'\nAll checks passed ({time.time() - t0:.1f}s).')
 if __name__ == '__main__':
     main()

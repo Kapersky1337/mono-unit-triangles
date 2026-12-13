@@ -89,7 +89,7 @@ vertices (at most 112 roots avoid one), and five frames per color show that 3 co
 | [note.pdf](note.pdf), [note.tex](note.tex) | the write-up |
 | [verify_triangles.py](verify_triangles.py) | builds every point set (the Leech vectors from the Golay code), checks inner products, local caps, link inner products, every polynomial certificate in every recursion, section sizes, and the sharpness examples |
 | [verify_triangles.log](verify_triangles.log) | output of the verifier |
-| [colorings.json](colorings.json) | coordinates, a largest triangle-free set, and a coloring with one more color for 1_21, 2_21 and 3_21; a tetrahedron-free set of 16 points and a 4-coloring with no monochromatic tetrahedron for 3_21 |
+| [colorings.json](colorings.json) | coordinates, a largest triangle-free set, and a coloring with one more color for 1_21, 2_21 and 3_21; for 3_21 also a tetrahedron-free set of 16 points, a 4-coloring with no monochromatic tetrahedron, and a 3-coloring with no monochromatic 5-vertex simplex |
 
 ## Related
 
